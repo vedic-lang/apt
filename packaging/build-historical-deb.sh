@@ -48,7 +48,7 @@ Version: $version
 Architecture: amd64
 Section: interpreters
 Priority: optional
-Maintainer: Pt. Prashant Tripathi <ptprashanttripathi@outlook.com>
+Maintainer: Pt. Prashant Tripathi <PtPrashantTripathi@outlook.com>
 Depends: ${deps#shlibs:Depends=}
 Conflicts: vedic-lang (<= 1.2.2)
 Replaces: vedic-lang (<= 1.2.2)
