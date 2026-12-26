@@ -121,3 +121,21 @@ Description: A Sanskrit programming language interpreter written in Rust
  A Sanskrit programming language interpreter written in Rust.
  building Debian packages from Rust projects.
 
+Package: vedic
+Architecture: amd64
+Version: 3.1.2-1
+Priority: optional
+Section: utility
+Maintainer: Pt. Prashant Tripathi <PtPrashantTripathi@outlook.com>
+Installed-Size: 2269
+Depends: libc6 (>= 2.39)
+Filename: pool/main/v/vedic/vedic_3.1.2-1_amd64.deb
+Size: 997748
+MD5sum: 027dba7db1eca64566816bda1a437af1
+SHA1: 75695717a37cc122b9fc685aad5e2881c27d93a0
+SHA256: cbaaa62813cff18000eaa320a45109108fbdc9161a72c630bd42861b8007fcfd
+SHA512: 09060ac1c41bc558feb82ef13465fbd8a73864f4f7ea1e85b004e90d3be7a4d9141a5eb1fae562ea6f9fa404b7eef4fa5afa3b28cbcf26abad17192218b26975
+Description: A Sanskrit programming language interpreter written in Rust
+ A Sanskrit programming language interpreter written in Rust.
+ building Debian packages from Rust projects.
+

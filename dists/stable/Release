@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 26 Dec 2026 12:44:36 +0000
+Date: Sat, 26 Dec 2026 12:59:37 +0000
 Label: Vedic
 Origin: Vedic
 Suite: stable
 MD5Sum:
- ef442fc50ba50313900368e08d4b7f1c             5067 main/binary-amd64/Packages
- 4deb2ce0f02efbfb839258849c06f464             1757 main/binary-amd64/Packages.gz
+ 33812da690f6789426dbb3e47bd4d971             5813 main/binary-amd64/Packages
+ 8f413954ef69e4466085dc748651b391             1960 main/binary-amd64/Packages.gz
 SHA1:
- 0bc38b2f9eaf47f9ff5baa7ce1ef4c22c9f59a91             5067 main/binary-amd64/Packages
- 72254aa21ef11cec7f990e3bc8e55b51d4cfc41a             1757 main/binary-amd64/Packages.gz
+ 921358a311f416658ac8e1fd2c487e4790c81033             5813 main/binary-amd64/Packages
+ 6f4f6d4e8d9d460f9f038d87643c4aa95795e66f             1960 main/binary-amd64/Packages.gz
 SHA256:
- 73cb8fa212c7f20bac7e4275f1f2c7d0618a051f9d68699f46140caa170fa6be             5067 main/binary-amd64/Packages
- 82a8d2ad9b67085f5035dc95c6c03bac42722ac86f146fbf411c3dd07d0932af             1757 main/binary-amd64/Packages.gz
+ 7a35e60558f5dd26194a254b0ce0ef0a0a5eea3bc5593cbbdd125d0e38ad67fc             5813 main/binary-amd64/Packages
+ d7e018f03884b10a3361ffb83b94f87f3f79bc8eb6f3b2217bf31c02a508503d             1960 main/binary-amd64/Packages.gz
 SHA512:
- dcbcd06918371b9e95506c21a6fdaeaac63a5623ea9138600da15632a6b946bd21cf5fe9f62f243c069093f99f53548471f83b3749ad79ff6716cdaac790306a             5067 main/binary-amd64/Packages
- 2b4768d7be471de96760d89a96ed426fd79f9480e503fc25de6d127de75dc04469fcb227be0ded3b15b887265211363f489c92b0b92ed8ecd1f04e0a0f29cbc6             1757 main/binary-amd64/Packages.gz
+ bb03536d00761a6975eaeefcedda4cc7ce4a0c68f4b6437ef588dbf61d8439b34d3f612c224ab6efa840be080dab7cf929b2b362d69b43b3e2ed6e7c0a2718b7             5813 main/binary-amd64/Packages
+ 963ab536378c7fc8a5e542dc9a6f36cc1cf09c6eaa0cc60e626e7937428c11288714d3279d09b682ef73aea96dac4fa5dc9a3151f0ef21b76003812c74f57356             1960 main/binary-amd64/Packages.gz
