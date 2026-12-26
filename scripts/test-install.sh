@@ -66,6 +66,11 @@ check_install() {
         test ! -s /tmp/output
         grep -Fq "insert ';' here" /tmp/error
     fi
+    if dpkg --compare-versions "$version" ge 3.1.2; then
+        # Before 3.1.2 the REPL crashed on its first line.
+        printf '%s\n' 'मान क = ५;' 'वद(क + १);' '#exit' | vedic -r > /tmp/repl
+        grep -q '६$' /tmp/repl
+    fi
     printf 'Installed vedic %s and ran Hello World.\n' "$version"
 }
 
