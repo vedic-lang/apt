@@ -42,13 +42,14 @@ esac
 mkdir debian
 printf 'Source: vedic\n\nPackage: vedic\nArchitecture: amd64\n' > debian/control
 deps=$(dpkg-shlibdeps -O -epkg/usr/bin/vedic)
+# The control fields are part of the pinned .deb bytes in packages.tsv; keep them unchanged.
 cat > pkg/DEBIAN/control <<CONTROL
 Package: vedic
 Version: $version
 Architecture: amd64
 Section: interpreters
 Priority: optional
-Maintainer: Pt. Prashant Tripathi <PtPrashantTripathi@outlook.com>
+Maintainer: Pt. Prashant Tripathi <ptprashanttripathi@outlook.com>
 Depends: ${deps#shlibs:Depends=}
 Conflicts: vedic-lang (<= 1.2.2)
 Replaces: vedic-lang (<= 1.2.2)
