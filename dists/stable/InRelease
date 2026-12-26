@@ -5,7 +5,7 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 24 Nov 2026 12:45:48 +0000
+Date: Sat, 26 Dec 2026 12:44:36 +0000
 Label: Vedic
 Origin: Vedic
 Suite: stable
@@ -23,15 +23,15 @@ SHA512:
  2b4768d7be471de96760d89a96ed426fd79f9480e503fc25de6d127de75dc04469fcb227be0ded3b15b887265211363f489c92b0b92ed8ecd1f04e0a0f29cbc6             1757 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEOUU1IAwEHOjir0fHg6oLrT4wM8EFAmsFhxoACgkQg6oLrT4w
-M8Fctgv/WIHMS5bS/yySkEL9JzwK89ARevlfwWSodZW9rTpLpgy6jRETNW3mYCrE
-5Hd6+BHks0vtRkjfKSkVXvApJDy8OD/bk5Wo5/qJzwsFdtpRC/uOiQMV8dBpItLw
-qDaGVLXS4EP3vB+ayAfpeBEESUcWGMUytcpL4uG9asluAiiEweV+HXhO4KwjS2Oz
-+1Y1H3o/aKzEkdoSc8wJJZmYY9DdFeXHu/BixTnHLgIrKHny/R1Busuc+r5l3DoQ
-bF1NhPYCueU5GctC6aApBkam5EIcBukHhGspSMdJspXwRjVN49/dJrLsQGg1/vdz
-a8jGw2rqpURzPeolE8b6t+4pMQLRRjHFocrvExWcXTzhioRXxX92h84r7PoieS4f
-nkUdekGnQXSzd/vwP+GMGSQtvcOPjbajw2f8i+99oiCW75gnUdfe8Z0DTnSsBBMi
-VEz4GaSP5EnqjTP8rjr5bJhOlXACBAAQnQzsgMkjDb3v5Lhoe+pYn3cUsUEnuGMu
-HuJUKbd/
-=vAp5
+iQGzBAEBCAAdFiEEOUU1IAwEHOjir0fHg6oLrT4wM8EFAmsvttMACgkQg6oLrT4w
+M8FKwQv/b8Gy5ZL+0ceIfvF/WuMBPnYqcjMiSMXnOTjwqRx9lyGBTf9EP9oKuVDj
+ZDRvH2xmU7eFV3uBbx3dnjfnHhf0B4VK23WAEss/Xi6wget6cvyM/MGVqcsXk2ne
+u9GSaJwlRkyURrcWPtRsEEKqpoPTOSd8bWfesK219lx7JDFSaZ+iN+OzN5Fga5qz
+dwhVhnSTC5olgP7epHyT9YF/qKEJh6He+nTMtYINp3Cf/PHEsi2sKPnjKl5Yl2Ib
+6HSU87221cAyEbAhYIUCA2eXul8iv5zKnOCPt8BYCK/Va6jaHNs6QMCDYB2esFYM
+1XEtMxNkm21w8nsdw9oYAKC7PAg3oRJdYqqMh30UYk3qoTQIGMPa8X9nQfie7BpA
+M0ajAl46odE+8MzKmMVxDKVh0RcvJk1ROlC6kXIBXWJ5gXpG/vctteeezW1ZqUab
+ddrzt+PLdUtG1/y7o3igGFVh00vr3PJIQHJmG20rWhs/jKDDFIotopbwnpGQ9wJV
+V0BDpgX4
+=cRw+
 -----END PGP SIGNATURE-----
