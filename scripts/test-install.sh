@@ -71,6 +71,11 @@ check_install() {
         printf '%s\n' 'मान क = ५;' 'वद(क + १);' '#exit' | vedic -r > /tmp/repl
         grep -q '६$' /tmp/repl
     fi
+    if dpkg --compare-versions "$version" ge 3.1.3; then
+        # 3.1.3 appends several .आगम values in call order and counts कुल in characters, not bytes.
+        printf '%s\n' 'मान ल = [];' 'ल.आगम("क", "ख");' 'वद(ल);' 'वद(कुल("नमस्ते"));' > /tmp/fixes.ved
+        test "$(vedic /tmp/fixes.ved)" = "$(printf '%s\n' '[क, ख]' '६')"
+    fi
     printf 'Installed vedic %s and ran Hello World.\n' "$version"
 }
 
